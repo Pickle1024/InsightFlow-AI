@@ -1,0 +1,7 @@
+{
+  "name": "Copy of InsightFlow AI",
+  "description": "A real-time AI companion that detects and collects key insights from your conversation to generate publishable content.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
